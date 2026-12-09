@@ -1,0 +1,1202 @@
+[
+  {
+    "line": "Jul 25 08:00:00 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.231 DST=10.0.0.10 PROTO=TCP SPT=1281 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicating a denied connection attempt, which is a normal security event."
+  },
+  {
+    "line": "Jul 25 08:00:00 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.231 DST=10.0.0.10 PROTO=TCP SPT=36822 DPT=21",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection attempt is a standard firewall action, not an attack."
+  },
+  {
+    "line": "Jul 25 08:00:00 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.231 DST=10.0.0.10 PROTO=TCP SPT=40166 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection attempt to SSH port 22 is a standard firewall action."
+  },
+  {
+    "line": "Jul 25 08:00:00 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.231 DST=10.0.0.10 PROTO=TCP SPT=5808 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to an internal host on port 23, which is commonly used for Telnet and may indicate unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 08:00:00 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.231 DST=10.0.0.10 PROTO=TCP SPT=7579 DPT=24",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicates a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:00:00 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.231 DST=10.0.0.10 PROTO=TCP SPT=62053 DPT=25",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection to port 25 (SMTP) from an external IP is a standard firewall action."
+  },
+  {
+    "line": "Jul 25 08:00:00 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.231 DST=10.0.0.10 PROTO=TCP SPT=22214 DPT=26",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicating a denied connection attempt, which is a normal security event."
+  },
+  {
+    "line": "Jul 25 08:00:00 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.231 DST=10.0.0.10 PROTO=TCP SPT=46582 DPT=27",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicates a denied connection attempt, which is a normal security event."
+  },
+  {
+    "line": "Jul 25 08:00:05 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.176 DST=10.0.0.10 PROTO=TCP SPT=52151 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for a legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 08:00:35 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.116 DST=10.0.0.10 PROTO=TCP SPT=26133 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for a legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 08:02:01 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.197 DST=10.0.0.10 PROTO=TCP SPT=1105 DPT=80",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for a legitimate TCP connection from internal IP to web server."
+  },
+  {
+    "line": "Jul 25 08:03:34 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.100 DST=10.0.0.10 PROTO=TCP SPT=27085 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for a legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 08:03:58 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.211 DST=10.0.0.10 PROTO=TCP SPT=50982 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection is a normal security action, not an attack."
+  },
+  {
+    "line": "Jul 25 08:03:58 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.211 DST=10.0.0.10 PROTO=TCP SPT=38569 DPT=21",
+    "label": "SUSPICIOUS",
+    "severity": 2,
+    "reason": "An external IP attempted to connect to an internal server on port 21 (FTP), which is often targeted by automated scans or attacks."
+  },
+  {
+    "line": "Jul 25 08:03:58 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.211 DST=10.0.0.10 PROTO=TCP SPT=17375 DPT=22",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a local SSH port, which may indicate unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 08:03:58 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.211 DST=10.0.0.10 PROTO=TCP SPT=62539 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to telnet port (23) from external IP, which is typically unsecured and may indicate reconnaissance or unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 08:03:58 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.211 DST=10.0.0.10 PROTO=TCP SPT=63674 DPT=24",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection is a standard firewall action, not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:03:58 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.211 DST=10.0.0.10 PROTO=TCP SPT=6152 DPT=25",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to an internal SMTP port, which may indicate a port scan or unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 08:05:01 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.158 DST=10.0.0.10 PROTO=TCP SPT=15039 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 08:06:13 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.160 DST=10.0.0.10 PROTO=TCP SPT=31114 DPT=445",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to an internal server on port 445, which is commonly associated with SMB and potential lateral movement risks."
+  },
+  {
+    "line": "Jul 25 08:06:35 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.194 DST=10.0.0.10 PROTO=TCP SPT=60899 DPT=80",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicating permitted outbound TCP traffic from internal IP to web server, typical benign network activity."
+  },
+  {
+    "line": "Jul 25 08:07:12 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.191 DST=10.0.0.10 PROTO=TCP SPT=43502 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicating a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:07:12 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.191 DST=10.0.0.10 PROTO=TCP SPT=1143 DPT=21",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a server port typically used for FTP, which may indicate unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 08:07:12 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.191 DST=10.0.0.10 PROTO=TCP SPT=64279 DPT=22",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual inbound TCP connection attempt to SSH port 22 from external IP."
+  },
+  {
+    "line": "Jul 25 08:07:12 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.191 DST=10.0.0.10 PROTO=TCP SPT=24820 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual TCP connection attempt to port 23 (Telnet) from external IP, which is often associated with unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 08:07:12 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.191 DST=10.0.0.10 PROTO=TCP SPT=32191 DPT=24",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log indicates a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:07:55 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.87 DST=10.0.0.10 PROTO=TCP SPT=43394 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicating legitimate SSH access from internal network."
+  },
+  {
+    "line": "Jul 25 08:08:11 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.197 DST=10.0.0.10 PROTO=TCP SPT=3400 DPT=443",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate outbound TCP connection to port 443."
+  },
+  {
+    "line": "Jul 25 08:09:38 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.238 DST=10.0.0.10 PROTO=TCP SPT=63467 DPT=443",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicates permitted outbound traffic to a known service (HTTPS), which is normal network behavior."
+  },
+  {
+    "line": "Jul 25 08:10:13 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.193 DST=10.0.0.10 PROTO=TCP SPT=59223 DPT=443",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate outbound TCP connection to port 443."
+  },
+  {
+    "line": "Jul 25 08:10:37 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.69 DST=10.0.0.10 PROTO=TCP SPT=1039 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 08:11:48 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.207 DST=10.0.0.10 PROTO=TCP SPT=14223 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log indicates a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:11:48 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.207 DST=10.0.0.10 PROTO=TCP SPT=26946 DPT=21",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection attempt to port 21, which is commonly used for FTP and often benign in context of firewall logs."
+  },
+  {
+    "line": "Jul 25 08:11:48 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.207 DST=10.0.0.10 PROTO=TCP SPT=52114 DPT=22",
+    "label": "SUSPICIOUS",
+    "severity": 2,
+    "reason": "Unusual inbound connection attempt to SSH port from external IP blocked by UFW."
+  },
+  {
+    "line": "Jul 25 08:11:48 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.207 DST=10.0.0.10 PROTO=TCP SPT=39854 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to Telnet port 23 from external IP, which is typically unsecured and may indicate reconnaissance or unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 08:12:51 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.182 DST=10.0.0.10 PROTO=TCP SPT=42038 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate MySQL connection attempt."
+  },
+  {
+    "line": "Jul 25 08:13:25 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.24 DST=10.0.0.10 PROTO=TCP SPT=3204 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 08:14:49 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.231 DST=10.0.0.10 PROTO=TCP SPT=52521 DPT=80",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP traffic from internal IP to web server."
+  },
+  {
+    "line": "Jul 25 08:15:30 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.138 DST=10.0.0.10 PROTO=TCP SPT=63822 DPT=3389",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to RDP port (3389) from an external IP, which may indicate unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 08:15:48 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.147 DST=10.0.0.10 PROTO=TCP SPT=27913 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log indicates legitimate network traffic permitted by firewall rules."
+  },
+  {
+    "line": "Jul 25 08:16:08 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.202 DST=10.0.0.10 PROTO=TCP SPT=44817 DPT=443",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicates permitted traffic, which is normal network behavior."
+  },
+  {
+    "line": "Jul 25 08:17:03 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.84 DST=10.0.0.10 PROTO=TCP SPT=46270 DPT=1433",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual TCP connection attempt to port 1433 (SQL Server) from external IP, potentially indicating reconnaissance or unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 08:17:40 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.147 DST=10.0.0.10 PROTO=TCP SPT=19444 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicating permitted SSH connection, no malicious indicators."
+  },
+  {
+    "line": "Jul 25 08:19:11 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.167 DST=10.0.0.10 PROTO=TCP SPT=19925 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicating legitimate SSH access from internal IP."
+  },
+  {
+    "line": "Jul 25 08:19:51 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.133 DST=10.0.0.10 PROTO=TCP SPT=7245 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate SSH connection from internal IP to server."
+  },
+  {
+    "line": "Jul 25 08:20:35 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.161 DST=10.0.0.10 PROTO=TCP SPT=23712 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicates a denied connection attempt, but no malicious intent or payload detected."
+  },
+  {
+    "line": "Jul 25 08:20:35 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.161 DST=10.0.0.10 PROTO=TCP SPT=8630 DPT=21",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a server port typically used for FTP, which may indicate unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 08:20:35 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.161 DST=10.0.0.10 PROTO=TCP SPT=36656 DPT=22",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a SSH port, which may indicate a brute force or unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 08:20:35 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.161 DST=10.0.0.10 PROTO=TCP SPT=55507 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to telnet port 23 from external IP, which is often associated with unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 08:20:35 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.161 DST=10.0.0.10 PROTO=TCP SPT=62011 DPT=24",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log indicates a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:20:35 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.161 DST=10.0.0.10 PROTO=TCP SPT=37833 DPT=25",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a local SMTP server, which may indicate port scanning or unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 08:20:35 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.161 DST=10.0.0.10 PROTO=TCP SPT=45092 DPT=26",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicating a denied connection attempt, which is a normal security event."
+  },
+  {
+    "line": "Jul 25 08:22:03 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.16 DST=10.0.0.10 PROTO=TCP SPT=51907 DPT=80",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicates permitted traffic, likely benign outbound connection to HTTP port."
+  },
+  {
+    "line": "Jul 25 08:23:11 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.30 DST=10.0.0.10 PROTO=TCP SPT=2373 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 08:24:06 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.76 DST=10.0.0.10 PROTO=TCP SPT=63375 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log indicates legitimate outbound SSH connection from internal IP."
+  },
+  {
+    "line": "Jul 25 08:24:14 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.70 DST=10.0.0.10 PROTO=TCP SPT=15187 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 08:24:56 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.235 DST=10.0.0.10 PROTO=TCP SPT=17064 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicating legitimate inbound connection to SSH service."
+  },
+  {
+    "line": "Jul 25 08:25:53 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.28 DST=10.0.0.10 PROTO=TCP SPT=24116 DPT=445",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP is attempting to connect to a common SMB port (445) which may indicate a potential reconnaissance or exploit attempt."
+  },
+  {
+    "line": "Jul 25 08:27:22 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.123 DST=10.0.0.10 PROTO=TCP SPT=42218 DPT=3389",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to RDP port 3389 from an external IP, which may indicate unauthorized remote access attempts."
+  },
+  {
+    "line": "Jul 25 08:28:43 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.108 DST=10.0.0.10 PROTO=TCP SPT=31810 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 08:29:05 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.247 DST=10.0.0.10 PROTO=TCP SPT=53662 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Blocked connection attempt to port 23 (Telnet), which is commonly associated with insecure remote access."
+  },
+  {
+    "line": "Jul 25 08:29:43 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.98 DST=10.0.0.10 PROTO=TCP SPT=50043 DPT=21",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a server port commonly used for FTP, which may indicate unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 08:30:53 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.169 DST=10.0.0.10 PROTO=TCP SPT=14214 DPT=3389",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to RDP port (3389) from an external IP, which may indicate unauthorized remote access attempts."
+  },
+  {
+    "line": "Jul 25 08:31:30 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.81 DST=10.0.0.10 PROTO=TCP SPT=10015 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicating a denied connection attempt, which is a normal security event."
+  },
+  {
+    "line": "Jul 25 08:31:30 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.81 DST=10.0.0.10 PROTO=TCP SPT=25215 DPT=21",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual TCP connection attempt from external IP to internal server port 21, which is commonly used for FTP and may indicate unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 08:31:30 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.81 DST=10.0.0.10 PROTO=TCP SPT=33838 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicates a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:31:30 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.81 DST=10.0.0.10 PROTO=TCP SPT=6522 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to port 23 (Telnet), which is commonly associated with insecure remote access."
+  },
+  {
+    "line": "Jul 25 08:31:30 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.81 DST=10.0.0.10 PROTO=TCP SPT=11290 DPT=24",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicating a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:31:30 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.81 DST=10.0.0.10 PROTO=TCP SPT=24811 DPT=25",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Incoming TCP connection attempt to port 25 (SMTP) from an external IP, which may indicate email relay abuse or spam activity."
+  },
+  {
+    "line": "Jul 25 08:31:30 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.81 DST=10.0.0.10 PROTO=TCP SPT=18676 DPT=26",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicating a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:32:41 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.22 DST=10.0.0.10 PROTO=TCP SPT=2272 DPT=20",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual TCP connection attempt from external IP to internal host on non-standard port."
+  },
+  {
+    "line": "Jul 25 08:32:41 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.22 DST=10.0.0.10 PROTO=TCP SPT=31398 DPT=21",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection attempt to port 21, which is commonly used for FTP and often benign in context of firewall logs."
+  },
+  {
+    "line": "Jul 25 08:32:41 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.22 DST=10.0.0.10 PROTO=TCP SPT=27018 DPT=22",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual inbound TCP connection attempt to SSH port 22 from external IP."
+  },
+  {
+    "line": "Jul 25 08:32:41 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.22 DST=10.0.0.10 PROTO=TCP SPT=29674 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Incoming TCP connection attempt to port 23 (Telnet) from external IP, which is commonly associated with unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 08:32:41 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.22 DST=10.0.0.10 PROTO=TCP SPT=45021 DPT=24",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log indicates a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:32:41 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.22 DST=10.0.0.10 PROTO=TCP SPT=32616 DPT=25",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection to port 25 (SMTP) from an external IP is a standard firewall action."
+  },
+  {
+    "line": "Jul 25 08:32:41 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.22 DST=10.0.0.10 PROTO=TCP SPT=9206 DPT=26",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log indicates a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:33:59 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.217 DST=10.0.0.10 PROTO=TCP SPT=18667 DPT=80",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP connection to web server port 80."
+  },
+  {
+    "line": "Jul 25 08:35:09 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.250 DST=10.0.0.10 PROTO=TCP SPT=50452 DPT=443",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicates permitted outbound traffic to a known service (HTTPS), which is normal network behavior."
+  },
+  {
+    "line": "Jul 25 08:36:44 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.36 DST=10.0.0.10 PROTO=TCP SPT=53259 DPT=3389",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual inbound TCP connection attempt to port 3389 (RDP) from external IP, potentially indicating unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 08:37:07 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.161 DST=10.0.0.10 PROTO=TCP SPT=33530 DPT=80",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicating permitted traffic from internal IP to web server, no signs of compromise."
+  },
+  {
+    "line": "Jul 25 08:38:15 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.207 DST=10.0.0.10 PROTO=TCP SPT=26299 DPT=80",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP traffic to port 80 from internal IP."
+  },
+  {
+    "line": "Jul 25 08:38:23 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.121 DST=10.0.0.10 PROTO=TCP SPT=18097 DPT=443",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate outbound TCP connection to port 443."
+  },
+  {
+    "line": "Jul 25 08:39:56 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.136 DST=10.0.0.10 PROTO=TCP SPT=57652 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log indicates a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:39:56 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.136 DST=10.0.0.10 PROTO=TCP SPT=10682 DPT=21",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a server port commonly used for FTP, which may indicate unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 08:39:56 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.136 DST=10.0.0.10 PROTO=TCP SPT=26245 DPT=22",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a SSH port, which may indicate a brute force or unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 08:39:56 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.136 DST=10.0.0.10 PROTO=TCP SPT=34002 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempted connection to Telnet port 23 from external IP, which is commonly associated with insecure remote access."
+  },
+  {
+    "line": "Jul 25 08:39:56 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.136 DST=10.0.0.10 PROTO=TCP SPT=14137 DPT=24",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicates a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:39:56 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.136 DST=10.0.0.10 PROTO=TCP SPT=55940 DPT=25",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a local SMTP server, which may indicate port scanning or unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 08:41:00 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.123 DST=10.0.0.10 PROTO=TCP SPT=27217 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicating a denied connection attempt, which is a normal security event."
+  },
+  {
+    "line": "Jul 25 08:41:00 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.123 DST=10.0.0.10 PROTO=TCP SPT=8952 DPT=21",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection attempt is a standard firewall action, not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:41:00 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.123 DST=10.0.0.10 PROTO=TCP SPT=2234 DPT=22",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual TCP connection attempt to SSH port from external IP blocked by UFW."
+  },
+  {
+    "line": "Jul 25 08:41:00 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.123 DST=10.0.0.10 PROTO=TCP SPT=57076 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to port 23 (Telnet), which is commonly associated with insecure remote access."
+  },
+  {
+    "line": "Jul 25 08:41:49 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.87 DST=10.0.0.10 PROTO=TCP SPT=26946 DPT=443",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate outbound TCP connection to port 443."
+  },
+  {
+    "line": "Jul 25 08:42:26 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.221 DST=10.0.0.10 PROTO=TCP SPT=39810 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log indicates a denied connection attempt, which is a normal security event."
+  },
+  {
+    "line": "Jul 25 08:42:26 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.221 DST=10.0.0.10 PROTO=TCP SPT=52682 DPT=21",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection attempt to port 21, which is commonly used for FTP and often benign in context of firewall logging."
+  },
+  {
+    "line": "Jul 25 08:42:26 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.221 DST=10.0.0.10 PROTO=TCP SPT=9934 DPT=22",
+    "label": "SUSPICIOUS",
+    "severity": 2,
+    "reason": "An external IP attempted to connect to a local SSH port, which is a common sign of probing or unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 08:42:26 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.221 DST=10.0.0.10 PROTO=TCP SPT=50908 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to port 23 (Telnet) from external IP, which is often associated with insecure remote access."
+  },
+  {
+    "line": "Jul 25 08:42:51 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.90 DST=10.0.0.10 PROTO=TCP SPT=42468 DPT=80",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP traffic from internal IP to web server."
+  },
+  {
+    "line": "Jul 25 08:43:42 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.75 DST=10.0.0.10 PROTO=TCP SPT=49341 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for a legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 08:44:23 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.243 DST=10.0.0.10 PROTO=TCP SPT=58227 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry for a TCP connection attempt to port 20, which is typically used for FTP data transfer and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:44:23 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.243 DST=10.0.0.10 PROTO=TCP SPT=21730 DPT=21",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual TCP connection attempt from external IP to internal server port 21, which is commonly used for FTP and may indicate probing or unauthorized access."
+  },
+  {
+    "line": "Jul 25 08:44:23 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.243 DST=10.0.0.10 PROTO=TCP SPT=30663 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection attempt to SSH port 22 is a standard firewall action."
+  },
+  {
+    "line": "Jul 25 08:44:23 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.243 DST=10.0.0.10 PROTO=TCP SPT=47978 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to port 23 (Telnet), which is commonly associated with insecure remote access."
+  },
+  {
+    "line": "Jul 25 08:44:23 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.243 DST=10.0.0.10 PROTO=TCP SPT=13725 DPT=24",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log indicates a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:45:02 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.90 DST=10.0.0.10 PROTO=TCP SPT=1458 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicating a denied connection attempt, which is a normal security event."
+  },
+  {
+    "line": "Jul 25 08:45:02 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.90 DST=10.0.0.10 PROTO=TCP SPT=7584 DPT=21",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicating a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:45:02 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.90 DST=10.0.0.10 PROTO=TCP SPT=47511 DPT=22",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a local SSH service, which may indicate unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 08:45:02 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.90 DST=10.0.0.10 PROTO=TCP SPT=12888 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to telnet port 23 from an external IP, which is commonly associated with unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 08:45:02 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.90 DST=10.0.0.10 PROTO=TCP SPT=34166 DPT=24",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicating a denied connection attempt, which is a normal security event."
+  },
+  {
+    "line": "Jul 25 08:45:02 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.90 DST=10.0.0.10 PROTO=TCP SPT=34609 DPT=25",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Incoming TCP connection attempt to port 25 (SMTP) from an external IP, which may indicate spam or mail server probing."
+  },
+  {
+    "line": "Jul 25 08:45:02 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.90 DST=10.0.0.10 PROTO=TCP SPT=48139 DPT=26",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicates a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:46:30 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.211 DST=10.0.0.10 PROTO=TCP SPT=51906 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicating permitted SSH connection, no malicious indicators."
+  },
+  {
+    "line": "Jul 25 08:46:50 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.85 DST=10.0.0.10 PROTO=TCP SPT=52015 DPT=443",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate outbound TCP connection to port 443."
+  },
+  {
+    "line": "Jul 25 08:47:14 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.124 DST=10.0.0.10 PROTO=TCP SPT=13448 DPT=21",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection attempt to port 21, which is commonly used for FTP and often benign in context of firewall logs."
+  },
+  {
+    "line": "Jul 25 08:47:18 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.10 DST=10.0.0.10 PROTO=TCP SPT=23331 DPT=443",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for a legitimate TCP connection from internal IP to HTTPS port."
+  },
+  {
+    "line": "Jul 25 08:48:21 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.201 DST=10.0.0.10 PROTO=TCP SPT=15503 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicating permitted SSH connection, no malicious indicators."
+  },
+  {
+    "line": "Jul 25 08:49:37 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.90 DST=10.0.0.10 PROTO=TCP SPT=58488 DPT=80",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP traffic from internal IP to web server."
+  },
+  {
+    "line": "Jul 25 08:49:54 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.194 DST=10.0.0.10 PROTO=TCP SPT=12831 DPT=3389",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to RDP port (3389) from an external IP, which may indicate unauthorized remote access attempts."
+  },
+  {
+    "line": "Jul 25 08:51:09 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.169 DST=10.0.0.10 PROTO=TCP SPT=40112 DPT=445",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual inbound TCP connection attempt to port 445 (SMB) from external IP, potentially indicating reconnaissance or exploit attempt."
+  },
+  {
+    "line": "Jul 25 08:51:27 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.131 DST=10.0.0.10 PROTO=TCP SPT=37789 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log indicates a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:51:27 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.131 DST=10.0.0.10 PROTO=TCP SPT=49157 DPT=21",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection attempt is a standard firewall action, not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:51:27 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.131 DST=10.0.0.10 PROTO=TCP SPT=57677 DPT=22",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a SSH port, which may indicate a brute force or unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 08:51:27 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.131 DST=10.0.0.10 PROTO=TCP SPT=5542 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual TCP connection attempt to port 23 (Telnet) from external IP, which is often associated with unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 08:51:27 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.131 DST=10.0.0.10 PROTO=TCP SPT=4654 DPT=24",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log indicates a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:51:27 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.131 DST=10.0.0.10 PROTO=TCP SPT=1998 DPT=25",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Incoming TCP connection attempt to port 25 (SMTP) from an external IP, which may indicate spam or mail server probing."
+  },
+  {
+    "line": "Jul 25 08:51:27 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.131 DST=10.0.0.10 PROTO=TCP SPT=48172 DPT=26",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log indicates a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:51:27 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.131 DST=10.0.0.10 PROTO=TCP SPT=16084 DPT=27",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection is a standard firewall action, not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:53:00 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.18 DST=10.0.0.10 PROTO=TCP SPT=11768 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for a legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 08:54:18 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.124 DST=10.0.0.10 PROTO=TCP SPT=17938 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicating legitimate SSH access from internal IP."
+  },
+  {
+    "line": "Jul 25 08:55:01 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.241 DST=10.0.0.10 PROTO=TCP SPT=8193 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicating permitted SSH connection, no malicious indicators."
+  },
+  {
+    "line": "Jul 25 08:55:42 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.99 DST=10.0.0.10 PROTO=TCP SPT=38826 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicating legitimate SSH access from internal IP."
+  },
+  {
+    "line": "Jul 25 08:56:59 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.222 DST=10.0.0.10 PROTO=TCP SPT=22604 DPT=21",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual TCP connection attempt from external IP to internal FTP port 21, blocked by UFW."
+  },
+  {
+    "line": "Jul 25 08:58:00 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.178 DST=10.0.0.10 PROTO=TCP SPT=62083 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicating legitimate SSH connection attempt."
+  },
+  {
+    "line": "Jul 25 08:58:46 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.8 DST=10.0.0.10 PROTO=TCP SPT=54138 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicating permitted SSH connection, no malicious indicators."
+  },
+  {
+    "line": "Jul 25 08:59:47 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.104 DST=10.0.0.10 PROTO=TCP SPT=15422 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log indicates a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 08:59:47 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.104 DST=10.0.0.10 PROTO=TCP SPT=34437 DPT=21",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual TCP connection attempt from external IP to internal server port 21 (FTP), blocked by UFW."
+  },
+  {
+    "line": "Jul 25 08:59:47 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.104 DST=10.0.0.10 PROTO=TCP SPT=49921 DPT=22",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual inbound connection attempt to SSH port from external IP blocked by UFW."
+  },
+  {
+    "line": "Jul 25 08:59:47 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.104 DST=10.0.0.10 PROTO=TCP SPT=22290 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual TCP connection attempt to port 23 (Telnet) from external IP, which is often associated with potential unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 09:00:00 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.113 DST=10.0.0.10 PROTO=TCP SPT=2675 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a local service (Telnet port 23) which is commonly associated with insecure remote access."
+  },
+  {
+    "line": "Jul 25 09:00:42 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.166 DST=10.0.0.10 PROTO=TCP SPT=15972 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicates permitted SSH connection, which is normal network traffic."
+  },
+  {
+    "line": "Jul 25 09:02:04 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.99 DST=10.0.0.10 PROTO=TCP SPT=36791 DPT=3389",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Blocked connection attempt to port 3389 (RDP) from an external IP, indicating potential remote access service probing."
+  },
+  {
+    "line": "Jul 25 09:03:24 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.178 DST=10.0.0.10 PROTO=TCP SPT=61361 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicating legitimate SSH access from internal IP."
+  },
+  {
+    "line": "Jul 25 09:04:20 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.109 DST=10.0.0.10 PROTO=TCP SPT=62808 DPT=1433",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Incoming TCP connection attempt to port 1433, commonly used for SQL Server, from an external IP."
+  },
+  {
+    "line": "Jul 25 09:04:39 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.78 DST=10.0.0.10 PROTO=TCP SPT=62000 DPT=443",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate outbound HTTPS traffic from internal IP."
+  },
+  {
+    "line": "Jul 25 09:04:47 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.75 DST=10.0.0.10 PROTO=TCP SPT=22459 DPT=443",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate outbound TCP connection to port 443."
+  },
+  {
+    "line": "Jul 25 09:05:09 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.129 DST=10.0.0.10 PROTO=TCP SPT=32349 DPT=443",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicating legitimate outbound TCP connection to HTTPS port 443."
+  },
+  {
+    "line": "Jul 25 09:06:03 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.93 DST=10.0.0.10 PROTO=TCP SPT=2889 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection is a standard firewall action, not inherently malicious."
+  },
+  {
+    "line": "Jul 25 09:06:03 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.93 DST=10.0.0.10 PROTO=TCP SPT=23690 DPT=21",
+    "label": "SUSPICIOUS",
+    "severity": 2,
+    "reason": "Incoming TCP connection attempt to port 21 (FTP) from an external IP, which may indicate unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 09:06:03 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.93 DST=10.0.0.10 PROTO=TCP SPT=64807 DPT=22",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a SSH port, which may indicate a brute force or unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 09:06:03 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.93 DST=10.0.0.10 PROTO=TCP SPT=40266 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to telnet port 23 from external IP, which is commonly associated with unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 09:06:03 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.93 DST=10.0.0.10 PROTO=TCP SPT=1913 DPT=24",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicates a denied connection attempt, which is a normal security event."
+  },
+  {
+    "line": "Jul 25 09:06:03 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.93 DST=10.0.0.10 PROTO=TCP SPT=15448 DPT=25",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Incoming TCP connection attempt to port 25 (SMTP) from an external IP, which may indicate spam or mail server probing."
+  },
+  {
+    "line": "Jul 25 09:06:10 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.118 DST=10.0.0.10 PROTO=TCP SPT=1689 DPT=80",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log indicates a permitted connection, likely legitimate traffic."
+  },
+  {
+    "line": "Jul 25 09:06:32 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.167 DST=10.0.0.10 PROTO=TCP SPT=10166 DPT=443",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate outbound TCP connection to port 443."
+  },
+  {
+    "line": "Jul 25 09:08:02 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.157 DST=10.0.0.10 PROTO=TCP SPT=25698 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking a TCP connection attempt is a normal security action, not an attack."
+  },
+  {
+    "line": "Jul 25 09:08:02 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.157 DST=10.0.0.10 PROTO=TCP SPT=26482 DPT=21",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection attempt to port 21, which is commonly used for FTP and often benign in context of firewall logs."
+  },
+  {
+    "line": "Jul 25 09:08:02 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.157 DST=10.0.0.10 PROTO=TCP SPT=54906 DPT=22",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a SSH port, which may indicate a brute force or unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 09:08:02 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.157 DST=10.0.0.10 PROTO=TCP SPT=15646 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to port 23 (Telnet), which is commonly used for unencrypted remote access and often targeted by attackers."
+  },
+  {
+    "line": "Jul 25 09:08:02 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.157 DST=10.0.0.10 PROTO=TCP SPT=52624 DPT=24",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection is a standard firewall action, not indicative of malicious activity."
+  },
+  {
+    "line": "Jul 25 09:08:24 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.48 DST=10.0.0.10 PROTO=TCP SPT=54010 DPT=1433",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Incoming TCP connection attempt to port 1433, commonly used for SQL Server, blocked by UFW."
+  },
+  {
+    "line": "Jul 25 09:09:16 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.26 DST=10.0.0.10 PROTO=TCP SPT=45145 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicating legitimate SSH access from internal IP."
+  },
+  {
+    "line": "Jul 25 09:10:21 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.220 DST=10.0.0.10 PROTO=TCP SPT=12204 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log indicates legitimate inbound connection allowed by firewall."
+  },
+  {
+    "line": "Jul 25 09:10:44 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.16 DST=10.0.0.10 PROTO=TCP SPT=3642 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for a legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 09:11:14 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.46 DST=10.0.0.10 PROTO=TCP SPT=30223 DPT=22",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log indicates legitimate SSH access from internal IP to server."
+  },
+  {
+    "line": "Jul 25 09:11:35 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.83 DST=10.0.0.10 PROTO=TCP SPT=43448 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 09:12:40 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.51 DST=10.0.0.10 PROTO=TCP SPT=49839 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for a legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 09:13:15 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.32 DST=10.0.0.10 PROTO=TCP SPT=59948 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log indicates a denied connection attempt, which is a normal security event."
+  },
+  {
+    "line": "Jul 25 09:13:15 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.32 DST=10.0.0.10 PROTO=TCP SPT=38559 DPT=21",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW blocking an incoming TCP connection attempt to port 21, which is commonly used for FTP and often benign in context of firewall logs."
+  },
+  {
+    "line": "Jul 25 09:13:15 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.32 DST=10.0.0.10 PROTO=TCP SPT=46294 DPT=22",
+    "label": "SUSPICIOUS",
+    "severity": 2,
+    "reason": "An external IP attempted to connect to a SSH port, which may indicate a brute force or unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 09:13:15 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.32 DST=10.0.0.10 PROTO=TCP SPT=12859 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to port 23 (Telnet), which is commonly associated with insecure remote access."
+  },
+  {
+    "line": "Jul 25 09:13:15 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.32 DST=10.0.0.10 PROTO=TCP SPT=30314 DPT=24",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicating a denied connection attempt, which is a normal security event."
+  },
+  {
+    "line": "Jul 25 09:13:15 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.32 DST=10.0.0.10 PROTO=TCP SPT=35431 DPT=25",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Incoming TCP connection attempt to SMTP port 25 from external IP, potentially indicating spam or mail server probing."
+  },
+  {
+    "line": "Jul 25 09:13:15 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.32 DST=10.0.0.10 PROTO=TCP SPT=37085 DPT=26",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log indicates a denied connection attempt, which is a standard firewall action and not inherently malicious."
+  },
+  {
+    "line": "Jul 25 09:13:15 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.32 DST=10.0.0.10 PROTO=TCP SPT=13552 DPT=27",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicating a denied connection attempt, which is a normal security event."
+  },
+  {
+    "line": "Jul 25 09:14:10 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.85 DST=10.0.0.10 PROTO=TCP SPT=46751 DPT=445",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Blocked connection attempt to port 445 (SMB) from external IP, which may indicate reconnaissance or malware activity."
+  },
+  {
+    "line": "Jul 25 09:15:24 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.187 DST=10.0.0.10 PROTO=TCP SPT=27392 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Incoming TCP connection attempt to port 23 (Telnet) from an external IP, which is commonly associated with unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 09:16:13 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.27 DST=10.0.0.10 PROTO=TCP SPT=47414 DPT=3389",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Blocked connection attempt to port 3389 (RDP) from an external IP, indicating potential remote access service exploitation attempt."
+  },
+  {
+    "line": "Jul 25 09:17:13 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.107 DST=10.0.0.10 PROTO=TCP SPT=48528 DPT=1433",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to SQL Server port 1433 from an external IP, which may indicate reconnaissance or unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 09:17:28 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.158 DST=10.0.0.10 PROTO=TCP SPT=59538 DPT=443",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate outbound TCP connection to port 443."
+  },
+  {
+    "line": "Jul 25 09:18:30 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.5 DST=10.0.0.10 PROTO=TCP SPT=26469 DPT=443",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry indicates permitted traffic, no malicious indicators detected."
+  },
+  {
+    "line": "Jul 25 09:19:36 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.70 DST=10.0.0.10 PROTO=TCP SPT=57240 DPT=80",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP traffic to port 80 from internal IP."
+  },
+  {
+    "line": "Jul 25 09:20:49 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.170 DST=10.0.0.10 PROTO=TCP SPT=47803 DPT=3389",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Attempt to connect to RDP port 3389 from an external IP, which may indicate unauthorized remote access attempts."
+  },
+  {
+    "line": "Jul 25 09:21:32 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.175 DST=10.0.0.10 PROTO=TCP SPT=42587 DPT=80",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP connection to HTTP port 80."
+  },
+  {
+    "line": "Jul 25 09:23:01 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.183 DST=10.0.0.10 PROTO=TCP SPT=63099 DPT=80",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP traffic from internal IP to web server."
+  },
+  {
+    "line": "Jul 25 09:23:11 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.90 DST=10.0.0.10 PROTO=TCP SPT=23669 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 09:23:35 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.161 DST=10.0.0.10 PROTO=TCP SPT=38515 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 09:24:20 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.210 DST=10.0.0.10 PROTO=TCP SPT=44988 DPT=21",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a local service (FTP on port 21), which may indicate unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 09:25:18 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.182 DST=10.0.0.10 PROTO=TCP SPT=26840 DPT=1433",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual TCP connection attempt to port 1433 (SQL Server) from external IP, potentially indicating reconnaissance or attack."
+  },
+  {
+    "line": "Jul 25 09:25:35 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.169 DST=10.0.0.10 PROTO=TCP SPT=27065 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicating a denied connection attempt, which is a normal security event."
+  },
+  {
+    "line": "Jul 25 09:25:35 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.169 DST=10.0.0.10 PROTO=TCP SPT=24620 DPT=21",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual TCP connection attempt from external IP to internal server port 21 (FTP), blocked by UFW."
+  },
+  {
+    "line": "Jul 25 09:25:35 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.169 DST=10.0.0.10 PROTO=TCP SPT=61515 DPT=22",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a SSH port, which may indicate a brute force or unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 09:25:35 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.169 DST=10.0.0.10 PROTO=TCP SPT=24347 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual TCP connection attempt from external IP to internal SSH port 23."
+  },
+  {
+    "line": "Jul 25 09:26:05 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.29 DST=10.0.0.10 PROTO=TCP SPT=37217 DPT=3389",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual inbound TCP connection attempt to port 3389 (RDP) from external IP, potentially indicating unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 09:27:20 fw kernel: [UFW ALLOW] IN=eth0 OUT= SRC=10.0.0.208 DST=10.0.0.10 PROTO=TCP SPT=47688 DPT=3306",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW ALLOW log entry for legitimate TCP connection to MySQL port 3306."
+  },
+  {
+    "line": "Jul 25 09:27:35 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.68 DST=10.0.0.10 PROTO=TCP SPT=43156 DPT=20",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicating a denied connection attempt, which is a normal security event."
+  },
+  {
+    "line": "Jul 25 09:27:35 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.68 DST=10.0.0.10 PROTO=TCP SPT=61356 DPT=21",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a server port commonly used for FTP, which may indicate unauthorized access attempts."
+  },
+  {
+    "line": "Jul 25 09:27:35 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.68 DST=10.0.0.10 PROTO=TCP SPT=10222 DPT=22",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "An external IP attempted to connect to a SSH port, which may indicate a brute force or unauthorized access attempt."
+  },
+  {
+    "line": "Jul 25 09:27:35 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.68 DST=10.0.0.10 PROTO=TCP SPT=11779 DPT=23",
+    "label": "SUSPICIOUS",
+    "severity": 3,
+    "reason": "Unusual TCP connection attempt from external IP to internal SSH port 23, which is not standard SSH (port 22) and may indicate probing or malicious intent."
+  },
+  {
+    "line": "Jul 25 09:27:35 fw kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.68 DST=10.0.0.10 PROTO=TCP SPT=47151 DPT=24",
+    "label": "BENIGN",
+    "severity": 1,
+    "reason": "UFW BLOCK log entry indicates a denied connection attempt, which is a normal security event."
+  }
+]
