@@ -1,0 +1,15 @@
+title: Detect Multiple Failed Connection Attempts to Common Service Ports
+description: Alert on multiple blocked connection attempts to common service ports (21,22,23,25,445,3389,1433) from different external IPs targeting the same internal IP.
+rule_type: alert
+severity: high
+threshold: 3
+condition: 
+  any:
+    - 
+      source.ip != "10.0.0.10"
+      destination.ip == "10.0.0.10"
+      message: ".*\[UFW BLOCK\].*"
+      source.port: any
+      destination.port: in [21, 22, 23, 25, 445, 3389, 1433]
+      count: 3
+      within: 15m
